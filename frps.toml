@@ -1,6 +1,8 @@
 bindAddr = "0.0.0.0"
 bindPort = 7000
 vhostHTTPPort = 8080
+vhostHTTPPort = 8443
 
 auth.method = "token"
+
 auth.token = "frp-cloudflare-tunnel"
